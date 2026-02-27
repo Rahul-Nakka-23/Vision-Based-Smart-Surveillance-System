@@ -1,0 +1,16 @@
+flask
+streamlit
+opencv-python
+torch
+torchvision
+ultralytics
+numpy
+pandas
+lapx
+cython
+scipy
+filterpy
+lap
+# bytetrack
+matplotlib
+Pillow
