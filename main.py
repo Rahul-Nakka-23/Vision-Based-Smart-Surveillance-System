@@ -102,13 +102,43 @@ def process_stream(source):
 
     # FPS Calculation Variables
     prev_time = time.time()
+    frame_count = 0
+    last_annotated_frame = None
     
     print("Starting Main Loop...")
+    
+    # Pre-compute ROI scaling for Optimization 2 (Frame Resizing)
+    if roi_polygon is not None:
+        orig_h, orig_w = initial_frame.shape[:2]
+        new_w, new_h = config.RESIZE_DIM
+        scale_x = new_w / orig_w
+        scale_y = new_h / orig_h
+        
+        # Scale the ROI coordinates down so they match the resized frame
+        roi_polygon_scaled = roi_polygon.copy()
+        for pt in roi_polygon_scaled:
+            pt[0][0] = int(pt[0][0] * scale_x)
+            pt[0][1] = int(pt[0][1] * scale_y)
+    else:
+        roi_polygon_scaled = None
+
     while True:
         ret, frame = cap.read()
         if not ret:
             print("End of stream.")
             break
+            
+        # Optimization 2: Resize frame before processing
+        frame = cv2.resize(frame, config.RESIZE_DIM)
+        frame_count += 1
+        
+        # Optimization 1: Frame Skipping
+        if config.FRAME_SKIP > 1 and frame_count % config.FRAME_SKIP != 0:
+            if last_annotated_frame is not None:
+                cv2.imshow(window_name, last_annotated_frame)
+                if cv2.waitKey(1) & 0xFF == ord('q'):
+                    break
+            continue
             
         # 1. Detection & Tracking using YOLOv8 built-in tracking module 
         # Classes: 0 (Person), 43 (Knife), 76 (Scissors)
@@ -168,7 +198,8 @@ def process_stream(source):
         is_violent, violence_score = action_recognizer.check_violence()
 
         # 2b. Behavior Analytics
-        inside_count, inside_ids = behavior.check_intrusion(center_ids, roi_polygon)
+        # Pass the SCALED roi_polygon so it matches YOLO's resized coordinate system
+        inside_count, inside_ids = behavior.check_intrusion(center_ids, roi_polygon_scaled)
         loitering_ids = behavior.check_loitering(inside_ids)
         fast_ids = behavior.check_speed(tracker_history, fps)
         
@@ -213,13 +244,13 @@ def process_stream(source):
             alert_mgr.log_event(frame, "Violence_Detected", -1, f"High optical chaotic movement, Score: {violence_score:.1f}")
 
         # 4. Draw overlays
-        if roi_polygon is not None:
-            # Draw semi-transparent ROI
+        if roi_polygon_scaled is not None:
+            # Draw semi-transparent ROI using the scaled polygon
             overlay = annotated_frame.copy()
-            cv2.fillPoly(overlay, [roi_polygon], config.COLOR_ROI)
+            cv2.fillPoly(overlay, [roi_polygon_scaled], config.COLOR_ROI)
             cv2.addWeighted(overlay, 0.3, annotated_frame, 0.7, 0, annotated_frame)
             # Draw ROI border
-            cv2.polylines(annotated_frame, [roi_polygon], True, config.COLOR_ROI, 2)
+            cv2.polylines(annotated_frame, [roi_polygon_scaled], True, config.COLOR_ROI, 2)
 
         # Draw Stats
         cv2.rectangle(annotated_frame, (0, 0), (350, 40), (0, 0, 0), -1)
@@ -227,6 +258,7 @@ def process_stream(source):
                     (10, 25), cv2.FONT_HERSHEY_SIMPLEX, 0.6, config.COLOR_TEXT, 2)
 
         # Show Output
+        last_annotated_frame = annotated_frame
         cv2.imshow(window_name, annotated_frame)
         
         # Handle Keypress

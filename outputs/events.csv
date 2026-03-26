@@ -338,3 +338,145 @@ Timestamp,Event_Type,Track_ID,Details,Image_Path
 2026-02-27 17:45:21,Violence_Detected,-1,"High optical chaotic movement, Score: 3.9",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260227_174521_722371.jpg
 2026-02-27 17:45:26,Violence_Detected,-1,"High optical chaotic movement, Score: 7.2",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260227_174526_800961.jpg
 2026-02-27 17:45:32,Violence_Detected,-1,"High optical chaotic movement, Score: 11.9",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260227_174532_125860.jpg
+2026-02-27 18:43:15,Intrusion,2,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184315_089274.jpg
+2026-02-27 18:43:15,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184315_103877.jpg
+2026-02-27 18:43:18,Intrusion,5,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184318_158545.jpg
+2026-02-27 18:43:20,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184320_406543.jpg
+2026-02-27 18:43:23,Intrusion,5,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184323_328710.jpg
+2026-02-27 18:43:25,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184325_585237.jpg
+2026-02-27 18:43:28,Loitering,5,> 10.0s,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Loitering_20260227_184328_338733.jpg
+2026-02-27 18:43:28,Intrusion,5,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184328_345485.jpg
+2026-02-27 18:43:30,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184330_955233.jpg
+2026-02-27 18:43:31,Loitering,7,> 10.0s,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Loitering_20260227_184331_409945.jpg
+2026-02-27 18:43:32,Intrusion,36,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184332_462841.jpg
+2026-02-27 18:43:35,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184335_978483.jpg
+2026-02-27 18:43:36,Loitering,7,> 10.0s,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Loitering_20260227_184336_668268.jpg
+2026-02-27 18:43:41,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260227_184341_393460.jpg
+2026-02-28 13:17:09,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_131709_821335.jpg
+2026-02-28 13:17:12,Violence_Detected,-1,"High optical chaotic movement, Score: 4.8",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_131712_355238.jpg
+2026-02-28 13:17:15,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_131715_922641.jpg
+2026-02-28 13:17:17,Violence_Detected,-1,"High optical chaotic movement, Score: 13.9",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_131717_467753.jpg
+2026-02-28 13:17:21,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_131721_070414.jpg
+2026-02-28 13:17:22,Violence_Detected,-1,"High optical chaotic movement, Score: 3.9",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_131722_631892.jpg
+2026-02-28 13:17:26,Loitering,1,> 10.0s,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Loitering_20260228_131726_114901.jpg
+2026-02-28 13:17:26,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_131726_161068.jpg
+2026-02-28 13:18:35,Violence_Detected,-1,"High optical chaotic movement, Score: 3.8",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_131835_771340.jpg
+2026-02-28 13:18:40,Violence_Detected,-1,"High optical chaotic movement, Score: 4.7",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_131840_832664.jpg
+2026-02-28 13:21:38,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132138_045515.jpg
+2026-02-28 13:21:38,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132138_050012.jpg
+2026-02-28 13:21:38,Intrusion,12,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132138_054021.jpg
+2026-02-28 13:21:38,Intrusion,8,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132138_725125.jpg
+2026-02-28 13:21:38,Intrusion,15,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132138_732675.jpg
+2026-02-28 13:21:43,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132143_077346.jpg
+2026-02-28 13:21:43,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132143_086017.jpg
+2026-02-28 13:21:43,Intrusion,41,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132143_097736.jpg
+2026-02-28 13:21:43,Violence_Detected,-1,"High optical chaotic movement, Score: 3.8",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132143_937400.jpg
+2026-02-28 13:21:44,Intrusion,45,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132144_557729.jpg
+2026-02-28 13:21:48,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132148_225261.jpg
+2026-02-28 13:21:48,Intrusion,41,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132148_235217.jpg
+2026-02-28 13:21:48,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132148_246421.jpg
+2026-02-28 13:21:49,Violence_Detected,-1,"High optical chaotic movement, Score: 4.7",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132149_008084.jpg
+2026-02-28 13:21:51,Intrusion,57,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132151_193055.jpg
+2026-02-28 13:21:51,Intrusion,77,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132151_283880.jpg
+2026-02-28 13:21:54,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132154_152071.jpg
+2026-02-28 13:21:54,Violence_Detected,-1,"High optical chaotic movement, Score: 5.9",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132154_165390.jpg
+2026-02-28 13:21:54,Intrusion,108,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132154_685236.jpg
+2026-02-28 13:21:56,Intrusion,57,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132156_244254.jpg
+2026-02-28 13:21:56,Intrusion,117,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132156_259765.jpg
+2026-02-28 13:21:57,Intrusion,126,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132157_871771.jpg
+2026-02-28 13:21:59,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132159_182737.jpg
+2026-02-28 13:21:59,Violence_Detected,-1,"High optical chaotic movement, Score: 4.1",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132159_210383.jpg
+2026-02-28 13:22:01,Intrusion,117,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132201_311405.jpg
+2026-02-28 13:22:01,Intrusion,135,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132201_319837.jpg
+2026-02-28 13:22:02,Intrusion,126,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132202_910365.jpg
+2026-02-28 13:22:04,Intrusion,150,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132204_033878.jpg
+2026-02-28 13:22:04,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132204_299767.jpg
+2026-02-28 13:22:04,Violence_Detected,-1,"High optical chaotic movement, Score: 4.7",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132204_309342.jpg
+2026-02-28 13:22:35,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132235_351231.jpg
+2026-02-28 13:22:35,Intrusion,12,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132235_364883.jpg
+2026-02-28 13:22:36,Intrusion,15,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132236_040610.jpg
+2026-02-28 13:22:36,Intrusion,8,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132236_962662.jpg
+2026-02-28 13:22:40,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132240_479422.jpg
+2026-02-28 13:22:40,Violence_Detected,-1,"High optical chaotic movement, Score: 3.8",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132240_762531.jpg
+2026-02-28 13:22:42,Intrusion,41,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132242_143983.jpg
+2026-02-28 13:22:45,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132245_950682.jpg
+2026-02-28 13:22:46,Violence_Detected,-1,"High optical chaotic movement, Score: 4.7",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132246_036529.jpg
+2026-02-28 13:24:12,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132412_203669.jpg
+2026-02-28 13:24:12,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132412_221799.jpg
+2026-02-28 13:24:12,Intrusion,12,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132412_226310.jpg
+2026-02-28 13:24:12,Intrusion,15,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132412_855285.jpg
+2026-02-28 13:24:14,Intrusion,8,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132414_700408.jpg
+2026-02-28 13:24:17,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132417_314826.jpg
+2026-02-28 13:24:17,Intrusion,3,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132417_496283.jpg
+2026-02-28 13:24:17,Intrusion,45,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132417_725476.jpg
+2026-02-28 13:24:19,Intrusion,7,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132419_027477.jpg
+2026-02-28 13:24:19,Intrusion,41,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132419_049165.jpg
+2026-02-28 13:24:23,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132423_093883.jpg
+2026-02-28 13:24:23,Intrusion,77,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132423_703574.jpg
+2026-02-28 13:24:24,Intrusion,41,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_132424_324269.jpg
+2026-02-28 13:25:38,Violence_Detected,-1,"High optical chaotic movement, Score: 3.8",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132538_824996.jpg
+2026-02-28 13:25:47,Violence_Detected,-1,"High optical chaotic movement, Score: 4.1",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132547_130290.jpg
+2026-02-28 13:25:55,Violence_Detected,-1,"High optical chaotic movement, Score: 3.9",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132555_365462.jpg
+2026-02-28 13:26:00,Violence_Detected,-1,"High optical chaotic movement, Score: 4.7",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132600_380505.jpg
+2026-02-28 13:26:05,Violence_Detected,-1,"High optical chaotic movement, Score: 6.4",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132605_493284.jpg
+2026-02-28 13:26:19,Violence_Detected,-1,"High optical chaotic movement, Score: 4.0",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132619_417528.jpg
+2026-02-28 13:26:55,Violence_Detected,-1,"High optical chaotic movement, Score: 3.9",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132655_953813.jpg
+2026-02-28 13:27:04,Violence_Detected,-1,"High optical chaotic movement, Score: 3.9",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_132704_426073.jpg
+2026-02-28 13:34:43,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_133443_146638.jpg
+2026-02-28 13:34:48,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_133448_225231.jpg
+2026-02-28 13:34:49,Weapon_Detected,4,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_133449_472532.jpg
+2026-02-28 13:34:53,Loitering,1,> 10.0s,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Loitering_20260228_133453_305030.jpg
+2026-02-28 13:34:53,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_133453_374436.jpg
+2026-02-28 13:34:54,Weapon_Detected,4,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_133454_945139.jpg
+2026-02-28 13:34:55,Weapon_Detected,6,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_133455_436888.jpg
+2026-02-28 13:34:58,Loitering,1,> 10.0s,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Loitering_20260228_133458_723461.jpg
+2026-02-28 13:34:58,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_133458_756954.jpg
+2026-02-28 13:35:00,Weapon_Detected,4,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_133500_670909.jpg
+2026-02-28 13:35:03,Loitering,1,> 10.0s,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Loitering_20260228_133503_985317.jpg
+2026-02-28 13:35:03,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_133503_992018.jpg
+2026-02-28 13:35:09,Loitering,1,> 10.0s,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Loitering_20260228_133509_333664.jpg
+2026-02-28 13:35:09,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_133509_446476.jpg
+2026-02-28 13:36:29,Violence_Detected,-1,"High optical chaotic movement, Score: 4.0",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_133629_016105.jpg
+2026-02-28 13:36:34,Violence_Detected,-1,"High optical chaotic movement, Score: 6.9",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_133634_151430.jpg
+2026-02-28 13:36:40,Violence_Detected,-1,"High optical chaotic movement, Score: 3.8",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_133640_376839.jpg
+2026-02-28 13:36:54,Violence_Detected,-1,"High optical chaotic movement, Score: 3.8",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_133654_024385.jpg
+2026-02-28 21:14:14,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_211414_485817.jpg
+2026-02-28 21:14:24,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_211424_930234.jpg
+2026-02-28 21:14:30,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_211430_062061.jpg
+2026-02-28 21:14:35,Loitering,1,> 10.0s,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Loitering_20260228_211435_166932.jpg
+2026-02-28 21:14:35,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_211435_175964.jpg
+2026-02-28 21:14:40,Loitering,1,> 10.0s,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Loitering_20260228_211440_312345.jpg
+2026-02-28 21:14:40,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_211440_318699.jpg
+2026-02-28 21:14:44,Violence_Detected,-1,"High optical chaotic movement, Score: 4.3",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_211444_075412.jpg
+2026-02-28 21:14:49,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_211449_525695.jpg
+2026-02-28 21:14:49,Violence_Detected,-1,"High optical chaotic movement, Score: 8.5",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260228_211449_531861.jpg
+2026-02-28 21:15:01,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_211501_512251.jpg
+2026-02-28 23:30:27,Weapon_Detected,2,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_233027_477820.jpg
+2026-02-28 23:30:32,Weapon_Detected,2,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_233032_945335.jpg
+2026-02-28 23:31:53,Weapon_Detected,7,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_233153_593642.jpg
+2026-02-28 23:31:59,Weapon_Detected,9,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_233159_074143.jpg
+2026-02-28 23:31:59,Weapon_Detected,10,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_233159_106030.jpg
+2026-02-28 23:31:59,Weapon_Detected,7,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_233159_794475.jpg
+2026-02-28 23:32:04,Weapon_Detected,9,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_233204_276173.jpg
+2026-02-28 23:32:15,Weapon_Detected,11,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260228_233215_796372.jpg
+2026-02-28 23:32:15,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260228_233215_856724.jpg
+2026-03-12 18:00:51,Intrusion,2,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260312_180051_861682.jpg
+2026-03-12 18:00:55,Intrusion,1,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260312_180055_155152.jpg
+2026-03-12 18:00:57,Intrusion,2,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260312_180057_158858.jpg
+2026-03-12 18:01:02,Intrusion,2,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260312_180102_497376.jpg
+2026-03-12 18:03:33,Intrusion,8,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260312_180333_382083.jpg
+2026-03-12 18:04:16,Intrusion,21,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260312_180416_584590.jpg
+2026-03-12 18:04:26,Weapon_Detected,34,Found Scissors/Weapon,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Weapon_Detected_20260312_180426_683253.jpg
+2026-03-12 18:04:29,Intrusion,43,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260312_180429_941557.jpg
+2026-03-12 18:04:34,Intrusion,21,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260312_180434_228578.jpg
+2026-03-25 09:50:46,Intrusion,5,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260325_095046_837009.jpg
+2026-03-25 09:50:48,Violence_Detected,-1,"High optical chaotic movement, Score: 8.0",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260325_095048_395844.jpg
+2026-03-25 09:50:52,Intrusion,5,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260325_095052_172762.jpg
+2026-03-25 09:50:57,Intrusion,5,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260325_095057_457381.jpg
+2026-03-25 09:51:20,Intrusion,5,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260325_095120_001642.jpg
+2026-03-25 09:51:34,Intrusion,5,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260325_095134_274863.jpg
+2026-03-25 09:51:39,Intrusion,5,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260325_095139_479029.jpg
+2026-03-25 09:51:39,Violence_Detected,-1,"High optical chaotic movement, Score: 3.9",C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Violence_Detected_20260325_095139_485869.jpg
+2026-03-25 09:51:44,Intrusion,5,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260325_095144_695302.jpg
+2026-03-25 09:54:41,Intrusion,3,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260325_095441_266294.jpg
+2026-03-25 09:55:28,Intrusion,3,Entered ROI,C:\Users\rahul\OneDrive\Desktop\smart survelliance\outputs\snapshots\Intrusion_20260325_095528_514066.jpg

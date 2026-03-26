@@ -14,7 +14,8 @@ class PersonDetector:
         
         # Determine device (CPU vs CUDA)
         self.device = "cuda" if torch.cuda.is_available() else "cpu"
-        self.model.to(self.device)
+        if not config.MODEL_PATH.endswith('.onnx'):
+            self.model.to(self.device)
         print(f"Model loaded on device: {self.device}")
 
     def detect(self, frame):

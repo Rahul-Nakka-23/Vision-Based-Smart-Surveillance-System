@@ -12,12 +12,13 @@ os.makedirs(MODELS_DIR, exist_ok=True)
 os.makedirs(OUTPUTS_DIR, exist_ok=True)
 os.makedirs(SNAPSHOTS_DIR, exist_ok=True)
 
-# YOLOv8 Configuration (Detection)
-# Standard COCO yolov8n.pt is often bad at detecting small weapons. 
-# We'll use a slightly larger model or a specialized model if provided.
-MODEL_NAME = "yolov8m.pt" # Upgrading from nano to medium for MUCH better object/weapon accuracy
+MODEL_NAME = "yolov8s.onnx" # Upgraded back to small (s) from nano (n) for weapon detection accuracy
 MODEL_PATH = os.path.join(MODELS_DIR, MODEL_NAME)
-CONFIDENCE_THRESHOLD = 0.30 # Lower threshold slightly to catch partially obscured weapons
+CONFIDENCE_THRESHOLD = 0.25 # Lowered to catch small/obscured weapons
+
+# Processing Optimization Configuration
+FRAME_SKIP = 3           # Process 1 frame every N frames for ML tasks
+RESIZE_DIM = (1280, 720)  # Increased from 640x480 to 720p so small weapons don't become invisible
 
 # Advanced Behavior / Violence Configuration
 # We will use a lightweight MobileNetV2 based model for video sequence violence detection
@@ -37,7 +38,7 @@ ABNORMAL_SPEED_THRESHOLD = 150 # Pixels per second (needs adjustment based on ca
 
 # Video sources
 # Set to 0 for webcam or provide an RTSP link or video file path
-VIDEO_SOURCE = "videoplayback.mp4" 
+VIDEO_SOURCE = 0
 
 # Colors (BGR for OpenCV)
 COLOR_BBOX = (0, 255, 0)

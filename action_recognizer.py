@@ -19,6 +19,8 @@ class ActionRecognizer:
         """
         self.frame_queue = collections.deque(maxlen=config.SEQUENCE_LENGTH)
         self.violence_score = 0.0
+        self.running_diff_sum = 0.0
+        self.diff_queue = collections.deque(maxlen=config.SEQUENCE_LENGTH - 1)
 
     def download_model(self):
         # Placeholder if we were to download an actual .h5 weights file
@@ -31,6 +33,21 @@ class ActionRecognizer:
         """
         gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
         gray = cv2.GaussianBlur(gray, (21, 21), 0)
+        
+        if len(self.frame_queue) > 0:
+            diff = cv2.absdiff(self.frame_queue[-1], gray)
+            _, thresh = cv2.threshold(diff, 25, 255, cv2.THRESH_BINARY)
+            
+            # Divide by FRAME_SKIP because skipping frames creates artificially 
+            # large differences between the sampled frames. We normalize it back.
+            movement_pixels = (np.sum(thresh) / 255.0) / float(getattr(config, 'FRAME_SKIP', 1))
+            
+            if len(self.diff_queue) == self.diff_queue.maxlen:
+                self.running_diff_sum -= self.diff_queue[0]
+                
+            self.diff_queue.append(movement_pixels)
+            self.running_diff_sum += movement_pixels
+            
         self.frame_queue.append(gray)
 
     def check_violence(self):
@@ -41,18 +58,8 @@ class ActionRecognizer:
         if len(self.frame_queue) < config.SEQUENCE_LENGTH:
             return False, 0.0
 
-        # Calculate average pixel intensity difference across the sequence
-        total_diff = 0
-        for i in range(1, len(self.frame_queue)):
-            diff = cv2.absdiff(self.frame_queue[i-1], self.frame_queue[i])
-            # Threshold to only count significant movement (ignore camera noise)
-            _, thresh = cv2.threshold(diff, 25, 255, cv2.THRESH_BINARY)
-            # Count the amount of white pixels (movement)
-            movement_pixels = np.sum(thresh) / 255.0
-            total_diff += movement_pixels
-
-        # Normalize the difference based on frame size and sequence length
-        avg_movement_per_frame = total_diff / float(config.SEQUENCE_LENGTH)
+        # Calculate average pixel intensity difference across the sequence in O(1)
+        avg_movement_per_frame = self.running_diff_sum / float(config.SEQUENCE_LENGTH)
         
         # Total pixels in a frame
         total_area = self.frame_queue[0].shape[0] * self.frame_queue[0].shape[1]
